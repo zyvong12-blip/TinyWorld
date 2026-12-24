@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/" />
+  <Project Path="TinyWorld/TinyWorld.vcxproj" Id="8c5e9acf-2ecf-4f65-ba33-44d897c69b07" />
+</Solution>
